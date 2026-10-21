@@ -1,0 +1,131 @@
+{
+  "resourceType": "Questionnaire",
+  "id": "valid-sdc-dont-commit",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire"
+    ]
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>SDC base Questionnaire</p><p>Name, age (0–120), smoking status, and visit reason.</p></div>"
+  },
+  "url": "http://example.org/fhir/Questionnaire/sdc-valid",
+  "version": "1.0.0",
+  "name": "SdcValidExample",
+  "title": "Valid SDC Questionnaire",
+  "status": "draft",
+  "subjectType": [
+    "Patient"
+  ],
+  "description": "Minimal Questionnaire conforming to the SDC Base Questionnaire profile. meta.profile is unversioned so it matches the loaded hl7.fhir.uv.sdc.r4 ci-build package. url is required by SDC.",
+  "item": [
+    {
+      "linkId": "name",
+      "text": "What is your name?",
+      "type": "string",
+      "required": true,
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "115-sdc-from-dont-commit--name"
+        }
+      ]
+    },
+    {
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+          "valueInteger": 0
+        },
+        {
+          "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+          "valueInteger": 120
+        }
+      ],
+      "linkId": "age",
+      "text": "Age in years",
+      "type": "integer",
+      "required": true,
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "115-sdc-from-dont-commit--age"
+        }
+      ]
+    },
+    {
+      "linkId": "smoker",
+      "text": "Do you currently smoke?",
+      "type": "boolean",
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "115-sdc-from-dont-commit--smoker"
+        }
+      ]
+    },
+    {
+      "linkId": "cigs-per-day",
+      "text": "How many cigarettes per day?",
+      "type": "integer",
+      "enableWhen": [
+        {
+          "question": "smoker",
+          "operator": "=",
+          "answerBoolean": true
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "115-sdc-from-dont-commit--cigs-per-day"
+        }
+      ]
+    },
+    {
+      "linkId": "reason",
+      "text": "Why are you here today?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+            "code": "routine",
+            "display": "Routine visit"
+          }
+        },
+        {
+          "valueCoding": {
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+            "code": "follow-up",
+            "display": "Follow-up"
+          }
+        },
+        {
+          "valueCoding": {
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+            "code": "new-problem",
+            "display": "New problem"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "115-sdc-from-dont-commit--reason"
+        }
+      ]
+    }
+  ],
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/version-algorithm",
+        "code": "semver"
+      }
+    }
+  ],
+  "date": "2024-06-01"
+}

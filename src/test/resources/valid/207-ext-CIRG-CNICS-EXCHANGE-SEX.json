@@ -1,0 +1,357 @@
+{
+  "resourceType": "Questionnaire",
+  "id": "CIRG-CNICS-EXCHANGE-SEX",
+  "title": "CNICS Exchange Sex Questionnaire",
+  "status": "active",
+  "description": "CNICS Exchange Sex Questionnaire.",
+  "item": [
+    {
+      "linkId": "EXCHANGE-SEX-0",
+      "text": "Have you ever had sex for shelter, food, clothing, drugs, money, or any other goods?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-0-0",
+            "display": "Yes",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-0-1",
+            "display": "No",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "207-ext-CIRG-CNICS-EXCHANGE-SEX--EXCHANGE-SEX-0"
+        }
+      ]
+    },
+    {
+      "linkId": "EXCHANGE-SEX-1",
+      "text": "Did you have sex for any of these things in the past 3 months?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-1-0",
+            "display": "Yes",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 0
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-1-1",
+            "display": "No",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 1
+            }
+          ]
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "207-ext-CIRG-CNICS-EXCHANGE-SEX--EXCHANGE-SEX-1"
+        }
+      ]
+    },
+    {
+      "linkId": "EXCHANGE-SEX-2",
+      "text": "Which of these things did you have sex for? Please check all that apply.",
+      "type": "choice",
+      "repeats": true,
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-0",
+            "display": "Place to stay/sleep",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-1",
+            "display": "Food",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-2",
+            "display": "Clothing",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-3",
+            "display": "Drugs",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-4",
+            "display": "Money",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-5",
+            "display": "Security/protection",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-6",
+            "display": "Transportation",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-7",
+            "display": "Medication",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-8",
+            "display": "Child care",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-9",
+            "display": "Something else",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-2-10",
+            "display": "Prefer not to say",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "207-ext-CIRG-CNICS-EXCHANGE-SEX--EXCHANGE-SEX-2"
+        }
+      ]
+    },
+    {
+      "linkId": "EXCHANGE-SEX-3",
+      "text": "Which of these things did you have sex for? Please check all that apply.",
+      "type": "choice",
+      "repeats": true,
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-0",
+            "display": "Place to stay/sleep",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 0
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-1",
+            "display": "Food",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 1
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-2",
+            "display": "Clothing",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 2
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-3",
+            "display": "Drugs",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 3
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-4",
+            "display": "Money",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 4
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-5",
+            "display": "Security/protection",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 5
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-6",
+            "display": "Transportation",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 6
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-7",
+            "display": "Medication",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 7
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-8",
+            "display": "Child care",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 8
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-9",
+            "display": "Something else",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 9
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-10",
+            "display": "Prefer not to say",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 10
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "EXCHANGE-SEX-3-11",
+            "display": "None of the above",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 11
+            }
+          ]
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "207-ext-CIRG-CNICS-EXCHANGE-SEX--EXCHANGE-SEX-3"
+        }
+      ]
+    },
+    {
+      "linkId": "EXCHANGE-SEX-SCORE-PAST-3-MONTHS",
+      "text": "Whether the patient indicated an exchange for sex in the past 3 months.",
+      "type": "string",
+      "readOnly": true,
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+          "valueExpression": {
+            "language": "text/fhirpath",
+            "expression": "iif(%resource.item.where(linkId='EXCHANGE-SEX-1').answer.empty() = false, %resource.item.where(linkId='EXCHANGE-SEX-1').answer.valueCoding.display, iif(%resource.item.where(linkId='EXCHANGE-SEX-3').answer.empty(),'', iif(%resource.item.where(linkId='EXCHANGE-SEX-3').answer.valueCoding.where(code = 'EXCHANGE-SEX-3-10').exists(),'', iif(%resource.item.where(linkId='EXCHANGE-SEX-3').answer.valueCoding.where(code = 'EXCHANGE-SEX-3-11').exists(),'No','Yes'))))"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "207-ext-CIRG-CNICS-EXCHANGE-SEX--EXCHANGE-SEX-SCORE-PAST-3-MONTHS"
+        }
+      ]
+    }
+  ]
+}

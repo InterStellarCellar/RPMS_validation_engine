@@ -1,0 +1,209 @@
+{
+  "resourceType": "Questionnaire",
+  "id": "bb",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">\n      <pre>\n        <b>Birth details - To be completed by health professional</b>\n  Name of child: ____________________________________\n            Sex: __\n            \n  Neonatal Information\n    Birth Weight (kg): ___________\n    Birth Length (cm): ___________\n    Vitamin K given  : __\n             1st dose: ___________\n             2nd dose: ___________\n    Hep B given      : __\n      Date given     : ___________\n    Abnormalities noted at birth:\n      _______________________________________________\n      </pre>\n    </div>"
+  },
+  "url": "http://hl7.org/fhir/Questionnaire/bb",
+  "title": "NSW Government My Personal Health Record",
+  "status": "draft",
+  "subjectType": [
+    "Patient"
+  ],
+  "date": "2013-02-19",
+  "publisher": "New South Wales Department of Health",
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "AU"
+        }
+      ]
+    }
+  ],
+  "item": [
+    {
+      "linkId": "birthDetails",
+      "text": "Birth details - To be completed by health professional",
+      "type": "group",
+      "item": [
+        {
+          "linkId": "group",
+          "type": "group",
+          "item": [
+            {
+              "linkId": "nameOfChild",
+              "text": "Name of child",
+              "type": "string",
+              "code": [
+                {
+                  "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                  "code": "232-ext-questionnaire-example-bluebook--nameOfChild"
+                }
+              ]
+            },
+            {
+              "linkId": "sex",
+              "text": "Sex",
+              "type": "choice",
+              "answerOption": [
+                {
+                  "valueCoding": {
+                    "code": "F",
+                    "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+                  }
+                },
+                {
+                  "valueCoding": {
+                    "code": "M",
+                    "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+                  }
+                }
+              ],
+              "code": [
+                {
+                  "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                  "code": "232-ext-questionnaire-example-bluebook--sex"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "linkId": "neonatalInformation",
+          "text": "Neonatal Information",
+          "type": "group",
+          "item": [
+            {
+              "linkId": "birthWeight",
+              "text": "Birth weight (kg)",
+              "type": "decimal",
+              "code": [
+                {
+                  "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                  "code": "232-ext-questionnaire-example-bluebook--birthWeight"
+                }
+              ]
+            },
+            {
+              "linkId": "birthLength",
+              "text": "Birth length (cm)",
+              "type": "decimal",
+              "code": [
+                {
+                  "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                  "code": "232-ext-questionnaire-example-bluebook--birthLength"
+                }
+              ]
+            },
+            {
+              "linkId": "vitaminKgiven",
+              "text": "Vitamin K given",
+              "type": "choice",
+              "answerOption": [
+                {
+                  "valueCoding": {
+                    "code": "INJECTION",
+                    "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+                  }
+                },
+                {
+                  "valueCoding": {
+                    "code": "INTRAVENOUS",
+                    "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+                  }
+                },
+                {
+                  "valueCoding": {
+                    "code": "ORAL",
+                    "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+                  }
+                }
+              ],
+              "item": [
+                {
+                  "linkId": "vitaminKgivenDoses",
+                  "type": "group",
+                  "enableWhen": [
+                    {
+                      "question": "vitaminKgiven",
+                      "operator": "exists",
+                      "answerBoolean": true
+                    }
+                  ],
+                  "item": [
+                    {
+                      "linkId": "vitaminiKDose1",
+                      "text": "1st dose",
+                      "type": "dateTime",
+                      "code": [
+                        {
+                          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                          "code": "232-ext-questionnaire-example-bluebook--vitaminiKDose1"
+                        }
+                      ]
+                    },
+                    {
+                      "linkId": "vitaminiKDose2",
+                      "text": "2nd dose",
+                      "type": "dateTime",
+                      "code": [
+                        {
+                          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                          "code": "232-ext-questionnaire-example-bluebook--vitaminiKDose2"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "code": [
+                {
+                  "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                  "code": "232-ext-questionnaire-example-bluebook--vitaminKgiven"
+                }
+              ]
+            },
+            {
+              "linkId": "hepBgiven",
+              "text": "Hep B given y / n",
+              "type": "boolean",
+              "item": [
+                {
+                  "linkId": "hepBgivenDate",
+                  "text": "Date given",
+                  "type": "date",
+                  "code": [
+                    {
+                      "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                      "code": "232-ext-questionnaire-example-bluebook--hepBgivenDate"
+                    }
+                  ]
+                }
+              ],
+              "code": [
+                {
+                  "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                  "code": "232-ext-questionnaire-example-bluebook--hepBgiven"
+                }
+              ]
+            },
+            {
+              "linkId": "abnormalitiesAtBirth",
+              "text": "Abnormalities noted at birth",
+              "type": "string",
+              "code": [
+                {
+                  "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+                  "code": "232-ext-questionnaire-example-bluebook--abnormalitiesAtBirth"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

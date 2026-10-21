@@ -1,0 +1,74 @@
+{
+  "resourceType": "Questionnaire",
+  "status": "draft",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Three enableWhen with enableBehavior any</p></div>"
+  },
+  "id": "valid-ew-any",
+  "title": "Three enableWhen with enableBehavior any",
+  "item": [
+    {
+      "linkId": "a",
+      "type": "boolean",
+      "text": "A",
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "55-enableWhen-three-with-behavior-any--a"
+        }
+      ]
+    },
+    {
+      "linkId": "b",
+      "type": "boolean",
+      "text": "B",
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "55-enableWhen-three-with-behavior-any--b"
+        }
+      ]
+    },
+    {
+      "linkId": "c",
+      "type": "boolean",
+      "text": "C",
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "55-enableWhen-three-with-behavior-any--c"
+        }
+      ]
+    },
+    {
+      "linkId": "d",
+      "type": "string",
+      "text": "Any true",
+      "enableWhen": [
+        {
+          "question": "a",
+          "operator": "=",
+          "answerBoolean": true
+        },
+        {
+          "question": "b",
+          "operator": "=",
+          "answerBoolean": true
+        },
+        {
+          "question": "c",
+          "operator": "=",
+          "answerBoolean": true
+        }
+      ],
+      "enableBehavior": "any",
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "55-enableWhen-three-with-behavior-any--d"
+        }
+      ]
+    }
+  ]
+}

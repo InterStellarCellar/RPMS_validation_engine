@@ -1,0 +1,53 @@
+{
+  "resourceType": "Questionnaire",
+  "status": "draft",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>optionExclusive</p></div>"
+  },
+  "id": "valid-option-excl",
+  "title": "optionExclusive",
+  "item": [
+    {
+      "linkId": "symptoms",
+      "type": "choice",
+      "text": "Symptoms",
+      "repeats": true,
+      "answerOption": [
+        {
+          "valueCoding": {
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+            "code": "fever",
+            "display": "Fever"
+          }
+        },
+        {
+          "valueCoding": {
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+            "code": "cough",
+            "display": "Cough"
+          }
+        },
+        {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-optionExclusive",
+              "valueBoolean": true
+            }
+          ],
+          "valueCoding": {
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+            "code": "none",
+            "display": "None of the above"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "98-ext-optionExclusive--symptoms"
+        }
+      ]
+    }
+  ]
+}

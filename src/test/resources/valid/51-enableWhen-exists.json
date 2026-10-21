@@ -1,0 +1,41 @@
+{
+  "resourceType": "Questionnaire",
+  "status": "draft",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>enableWhen exists</p></div>"
+  },
+  "id": "valid-ew-exists",
+  "title": "enableWhen exists",
+  "item": [
+    {
+      "linkId": "note",
+      "type": "string",
+      "text": "Optional note",
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "51-enableWhen-exists--note"
+        }
+      ]
+    },
+    {
+      "linkId": "follow",
+      "type": "string",
+      "text": "Follow-up",
+      "enableWhen": [
+        {
+          "question": "note",
+          "operator": "exists",
+          "answerBoolean": true
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "51-enableWhen-exists--follow"
+        }
+      ]
+    }
+  ]
+}

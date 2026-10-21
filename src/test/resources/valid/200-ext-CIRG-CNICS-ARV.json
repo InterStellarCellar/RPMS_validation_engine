@@ -1,0 +1,613 @@
+{
+  "resourceType": "Questionnaire",
+  "id": "CIRG-CNICS-ARV",
+  "title": "CNICS Antiretroviral (ARV) medications and adherence",
+  "status": "active",
+  "description": "CNICS Antiretroviral (ARV) medications and adherence questionnaire. Based on unpublished work by Fredericksen R et. al, and: Lu M, Safren SA, Skolnik PR, et al. Optimal recall period and response task for self-reported HIV medication adherence. AIDS Behav. 2008;12(1):86-94.  Simoni JM, Kurth AE, Pearson CR, Pantalone DW, Merrill JO, Frick PA. Self-report measures of antiretroviral therapy adherence: A review with recommendations for HIV research and clinical management. AIDS Behav. 2006;10(3):227-245.  Chesney MA, Ickovics JR, Chambers DB, et al. Self-reported adherence to antiretroviral medications among participants in HIV clinical trials: the AACTG adherence instruments. Patient Care Committee & Adherence Working Group of the Outcomes Committee of the Adult AIDS Clinical Trials Group (AACTG). AIDS Care. 2000;12(3):255-266.",
+  "item": [
+    {
+      "linkId": "ARV-header",
+      "text": "Now we are going to ask you about your HIV medications. Many patients find it difficult to take all of their HIV medications exactly as prescribed.",
+      "type": "display"
+    },
+    {
+      "linkId": "ARV-0",
+      "text": "Are you currently taking any HIV medications?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "ARV-0-0",
+            "display": "Yes, pills",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-0-1",
+            "display": "Yes, injectable",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-0-2",
+            "display": "No",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-0"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-1",
+      "text": "Are you currently taking any HIV medications?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "ARV-1-0",
+            "display": "No",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-1-1",
+            "display": "Yes, pills",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-1-2",
+            "display": "Yes, injectable",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-1-3",
+            "display": "Yes, both pills and injectables",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-1"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-2",
+      "text": "Have you ever taken injectable HIV medications?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "ARV-2-0",
+            "display": "Yes",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-2-1",
+            "display": "No",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-2"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-3",
+      "text": "What were the reason(s) you stopped taking injectable HIV medications? Please select all that apply.",
+      "type": "choice",
+      "repeats": "true",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "ARV-3-0",
+            "display": "Pain during injection",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-1",
+            "display": "Pain in days after injection",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-2",
+            "display": "Other side effects",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-3",
+            "display": "Cost/insurance problem",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-4",
+            "display": "Missed or late appointment",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-5",
+            "display": "Could no/did not want to come into clinic every 4-8 weeks",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-6",
+            "display": "I do not think it was effective",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-7",
+            "display": "Provider said I should stop",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-8",
+            "display": "Pregnancy",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-9",
+            "display": "Travel",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-3-10",
+            "display": "Other reason(s) not listed here",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-3"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-4",
+      "text": "Thinking about the past 4 weeks, on average how would you rate your ability to take all of your HIV antiretroviral medications as your doctor prescribed?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "ARV-4-0",
+            "display": "Very poor",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 0
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-4-1",
+            "display": "Poor",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 1
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-4-2",
+            "display": "Fair",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 2
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-4-3",
+            "display": "Good",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 3
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-4-4",
+            "display": "Very good",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 4
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-4-4",
+            "display": "Excellent",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 5
+            }
+          ]
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-4"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-5",
+      "text": "How many doses of your medications did you miss in the last 4 days?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "ARV-5-0",
+            "display": "0",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-5-1",
+            "display": "1",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-5-2",
+            "display": "2",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-5-3",
+            "display": "3",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-5-4",
+            "display": "4",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-5-4",
+            "display": "More than 4",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-5"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-6",
+      "text": "How many doses of your medications did you miss in the last 7 days?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "ARV-6-0",
+            "display": "0",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-6-1",
+            "display": "1",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-6-2",
+            "display": "2",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-6-3",
+            "display": "3",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-6-4",
+            "display": "4",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-6-4",
+            "display": "More than 4",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-6"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-7",
+      "text": "Some people find that they forget to take their pills on the weekend days. Did you miss any of your medication last weekend - last Saturday or Sunday?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "ARV-7-0",
+            "display": "Yes",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-7-1",
+            "display": "No",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-7"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-8",
+      "text": "When was the last time you missed any of your HIV medications?",
+      "type": "choice",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "code": "ARV-8-0",
+            "display": "within the past week",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 0
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-8-1",
+            "display": "1-2 weeks ago",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 1
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-8-2",
+            "display": "2-4 weeks ago",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 2
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-8-3",
+            "display": "1-3 months ago",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 3
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-8-4",
+            "display": "more than 3 months ago",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 4
+            }
+          ]
+        },
+        {
+          "valueCoding": {
+            "code": "ARV-8-4",
+            "display": "never skip medications",
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures"
+          },
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/ordinalValue",
+              "valueDecimal": 5
+            }
+          ]
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-8"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-9",
+      "text": "Touch or click on the point along the line that most closely reflects how much of your HIV medications you have taken in the last month.",
+      "type": "integer",
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/ValueSet/questionnaire-item-control",
+                "code": "slider"
+              }
+            ]
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-9"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-SRS",
+      "text": "Antiretroviral adherence: Self Rating Scale (SRS)",
+      "type": "string",
+      "readOnly": true,
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+          "valueExpression": {
+            "language": "text/fhirpath",
+            "expression": "%resource.item.where(linkId='ARV-4').answer.valueCoding.display"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-SRS"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-last-missed",
+      "text": "Antiretroviral adherence: last missed dose",
+      "type": "string",
+      "readOnly": true,
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+          "valueExpression": {
+            "language": "text/fhirpath",
+            "expression": "%resource.item.where(linkId='ARV-8').answer.valueCoding.display"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-last-missed"
+        }
+      ]
+    },
+    {
+      "linkId": "ARV-VAS",
+      "text": "Antiretroviral adherence: Percent ART taken (visual analog scale)",
+      "type": "integer",
+      "readOnly": true,
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+          "valueExpression": {
+            "language": "text/fhirpath",
+            "expression": "%resource.item.where(linkId='ARV-9').answer.valueInteger"
+          }
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "200-ext-CIRG-CNICS-ARV--ARV-VAS"
+        }
+      ]
+    }
+  ]
+}

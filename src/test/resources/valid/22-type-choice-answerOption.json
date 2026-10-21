@@ -1,0 +1,42 @@
+{
+  "resourceType": "Questionnaire",
+  "status": "draft",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Choice with answerOption</p></div>"
+  },
+  "id": "valid-choice-options",
+  "title": "Choice with answerOption",
+  "item": [
+    {
+      "linkId": "color",
+      "type": "choice",
+      "text": "Favorite color",
+      "answerOption": [
+        {
+          "valueCoding": {
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+            "code": "red",
+            "display": "Red"
+          }
+        },
+        {
+          "valueCoding": {
+            "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+            "code": "blue",
+            "display": "Blue"
+          }
+        },
+        {
+          "valueString": "Other"
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "22-type-choice-answerOption--color"
+        }
+      ]
+    }
+  ]
+}

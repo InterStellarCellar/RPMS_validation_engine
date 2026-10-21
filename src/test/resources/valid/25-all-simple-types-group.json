@@ -1,0 +1,193 @@
+{
+  "resourceType": "Questionnaire",
+  "status": "draft",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>All common types under a group</p></div>"
+  },
+  "id": "valid-all-types",
+  "title": "All common types under a group",
+  "name": "ValidAllTypes",
+  "url": "http://example.org/fhir/Questionnaire/valid-all-types",
+  "item": [
+    {
+      "linkId": "g",
+      "type": "group",
+      "text": "Demographics",
+      "item": [
+        {
+          "linkId": "g.bool",
+          "type": "boolean",
+          "text": "Bool",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.bool"
+            }
+          ]
+        },
+        {
+          "linkId": "g.dec",
+          "type": "decimal",
+          "text": "Decimal",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.dec"
+            }
+          ]
+        },
+        {
+          "linkId": "g.int",
+          "type": "integer",
+          "text": "Integer",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.int"
+            }
+          ]
+        },
+        {
+          "linkId": "g.date",
+          "type": "date",
+          "text": "Date",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.date"
+            }
+          ]
+        },
+        {
+          "linkId": "g.dt",
+          "type": "dateTime",
+          "text": "DateTime",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.dt"
+            }
+          ]
+        },
+        {
+          "linkId": "g.time",
+          "type": "time",
+          "text": "Time",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.time"
+            }
+          ]
+        },
+        {
+          "linkId": "g.str",
+          "type": "string",
+          "text": "String",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.str"
+            }
+          ]
+        },
+        {
+          "linkId": "g.txt",
+          "type": "text",
+          "text": "Text",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.txt"
+            }
+          ]
+        },
+        {
+          "linkId": "g.url",
+          "type": "url",
+          "text": "URL",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.url"
+            }
+          ]
+        },
+        {
+          "linkId": "g.att",
+          "type": "attachment",
+          "text": "Attachment",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.att"
+            }
+          ]
+        },
+        {
+          "linkId": "g.ref",
+          "type": "reference",
+          "text": "Reference",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.ref"
+            }
+          ]
+        },
+        {
+          "linkId": "g.qty",
+          "type": "quantity",
+          "text": "Quantity",
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.qty"
+            }
+          ]
+        },
+        {
+          "linkId": "g.choice",
+          "type": "choice",
+          "text": "Choice",
+          "answerOption": [
+            {
+              "valueInteger": 1
+            },
+            {
+              "valueInteger": 2
+            }
+          ],
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.choice"
+            }
+          ]
+        },
+        {
+          "linkId": "g.open",
+          "type": "open-choice",
+          "text": "Open",
+          "answerOption": [
+            {
+              "valueString": "A"
+            }
+          ],
+          "code": [
+            {
+              "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+              "code": "25-all-simple-types-group--g.open"
+            }
+          ]
+        },
+        {
+          "linkId": "g.disp",
+          "type": "display",
+          "text": "Please answer carefully."
+        }
+      ]
+    }
+  ]
+}
