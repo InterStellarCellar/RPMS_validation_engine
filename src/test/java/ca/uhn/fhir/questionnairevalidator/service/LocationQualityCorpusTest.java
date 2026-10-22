@@ -1,0 +1,145 @@
+package ca.uhn.fhir.questionnairevalidator.service;
+
+import ca.uhn.fhir.questionnairevalidator.dto.ValidateResponse;
+import ca.uhn.fhir.questionnairevalidator.dto.ValidationIssueDto;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Timeout;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.MethodSource;
+
+import java.io.IOException;
+import java.util.List;
+import java.util.Locale;
+import java.util.concurrent.TimeUnit;
+import java.util.stream.Stream;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+/**
+ * Quality / documentation corpus: fixtures under {@code classpath:location-quality/*.json}
+ * produce validation issues whose {@code location} and {@code line}/{@code column} are
+ * asserted according to {@code expectations.tsv}.
+ *
+ * <p>Covers accurate enrichment ({@link InvariantLocationEnricher}, parse locators) and
+ * documents HAPI's coarse {@code line=1} + large-column reporting for many instance issues.
+ * See {@code location-quality/README.md}.
+ */
+class LocationQualityCorpusTest {
+
+	private static final String CORPUS_DIR = "location-quality/";
+
+	private static QuestionnaireValidationService ourService;
+
+	@BeforeAll
+	static void init() {
+		ourService = CorpusTestSupport.service();
+	}
+
+	record Case(
+			String filename,
+			String messageSubstring,
+			int minIssues,
+			String locationSubstring,
+			String lineMode,
+			int lineArg) {}
+
+	static Stream<Case> corpusCases() throws IOException {
+		return CorpusTestSupport.expectationRows(CORPUS_DIR, 6).stream()
+				.map(parts -> new Case(
+						parts[0],
+						parts[1],
+						Integer.parseInt(parts[2]),
+						parts[3],
+						parts[4].toLowerCase(Locale.ROOT),
+						Integer.parseInt(parts[5])));
+	}
+
+	@ParameterizedTest(name = "{0} → {1} ({4})")
+	@MethodSource("corpusCases")
+	@Timeout(value = 60, unit = TimeUnit.SECONDS)
+	void fixture_reportsExpectedLocationQuality(Case theCase) {
+		String json = CorpusTestSupport.readFixture(CORPUS_DIR, theCase.filename());
+		ValidateResponse response = ourService.validate(json, "");
+		List<ValidationIssueDto> matches =
+				CorpusTestSupport.issuesContaining(response.getIssues(), theCase.messageSubstring());
+
+		assertTrue(
+				matches.size() >= theCase.minIssues(),
+				() -> theCase.filename() + " expected >= " + theCase.minIssues()
+						+ " issue(s) containing \"" + theCase.messageSubstring()
+						+ "\", found " + matches.size() + ". All issues:\n"
+						+ describeIssues(response.getIssues()));
+
+		for (ValidationIssueDto issue : matches) {
+			if (!"-".equals(theCase.locationSubstring())) {
+				assertNotNull(issue.getLocation(), () -> theCase.filename() + " matching issue has null location: "
+						+ issue.getMessage());
+				assertTrue(
+						issue.getLocation().contains(theCase.locationSubstring()),
+						() -> theCase.filename() + " location \"" + issue.getLocation()
+								+ "\" does not contain \"" + theCase.locationSubstring()
+								+ "\" for message: " + issue.getMessage());
+			}
+			assertLineMode(theCase, issue);
+		}
+	}
+
+	private static void assertLineMode(Case theCase, ValidationIssueDto theIssue) {
+		Integer line = theIssue.getLine();
+		Integer column = theIssue.getColumn();
+		assertNotNull(line, () -> theCase.filename() + " matching issue has null line: " + theIssue.getMessage());
+
+		switch (theCase.lineMode()) {
+			case "exact" -> assertEquals(
+					theCase.lineArg(),
+					line.intValue(),
+					() -> theCase.filename() + " expected exact line " + theCase.lineArg()
+							+ " but was " + line + ":" + column + " — " + theIssue.getMessage());
+			case "min" -> assertTrue(
+					line >= theCase.lineArg(),
+					() -> theCase.filename() + " expected line >= " + theCase.lineArg()
+							+ " but was " + line + ":" + column + " — " + theIssue.getMessage());
+			case "coarse1" -> {
+				assertEquals(
+						1,
+						line.intValue(),
+						() -> theCase.filename() + " expected coarse line=1 but was " + line
+								+ ":" + column + " — " + theIssue.getMessage()
+								+ " (if locations were enriched, update expectations.tsv)");
+				assertNotNull(
+						column,
+						() -> theCase.filename() + " coarse1 issue missing column: " + theIssue.getMessage());
+				assertTrue(
+						column > theCase.lineArg(),
+						() -> theCase.filename() + " expected column > " + theCase.lineArg()
+								+ " on line 1 but was " + line + ":" + column
+								+ " — " + theIssue.getMessage());
+			}
+			default -> throw new IllegalArgumentException(
+					"Unknown lineMode '" + theCase.lineMode() + "' for " + theCase.filename());
+		}
+	}
+
+	@Test
+	void expectations_coverEveryFixtureFile() throws IOException {
+		CorpusTestSupport.assertFixturesMatchExpectations(
+				CORPUS_DIR, corpusCases().map(Case::filename).distinct().toList());
+	}
+
+	/** Like {@link CorpusTestSupport#describeIssues} but with the reported location. */
+	private static String describeIssues(List<ValidationIssueDto> theIssues) {
+		StringBuilder out = new StringBuilder();
+		for (ValidationIssueDto issue : theIssues) {
+			out.append("  [")
+					.append(issue.getSeverity())
+					.append(" @ ").append(issue.getLine()).append(':').append(issue.getColumn())
+					.append(" loc=").append(issue.getLocation())
+					.append(' ').append(issue.getMessage())
+					.append("]\n");
+		}
+		return out.toString();
+	}
+}
