@@ -1,0 +1,32 @@
+{
+  "resourceType": "Questionnaire",
+  "status": "draft",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">x</div>"
+  },
+  "item": [
+    {
+      "linkId": "a",
+      "type": "choice",
+      "text": "A",
+      "repeats": false,
+      "answerOption": [
+        {
+          "valueString": "x",
+          "initialSelected": true
+        },
+        {
+          "valueString": "y",
+          "initialSelected": true
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "42-multiple-initialSelected-without-repeats--a"
+        }
+      ]
+    }
+  ]
+}
