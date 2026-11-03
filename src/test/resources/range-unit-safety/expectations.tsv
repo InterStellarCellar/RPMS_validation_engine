@@ -1,0 +1,24 @@
+# range-unit-safety expectations
+# filename<TAB>minIssues<TAB>messageSubstring
+# minIssues 0 means the substring must not appear (control fixtures).
+# Each fixture is valid JSON / clean FHIR parse.
+
+01-minValue-greater-than-maxValue.json	1	minValue is greater than maxValue
+02-minValue-equals-maxValue.json	1	minValue equals maxValue
+03-sliderStepValue-larger-than-range.json	1	sliderStepValue is larger than maxValue minus minValue
+04-unitValueSet-unresolved.json	1	unitValueSet could not be resolved
+05-unit-bad-ucum.json	1	Unknown UCUM unit
+06-weight-with-celsius-unit.json	1	unit dimension does not match concept
+07-spo2-max-over-100.json	1	declared value range is outside typical physiological bounds
+08-hidden-and-required.json	1	hidden item should not be required
+09-hr-sane-range-ok.json	0	unit dimension does not match concept
+09-hr-sane-range-ok.json	0	declared value range is outside typical physiological bounds
+10-answerValueSet-unresolved-combo.json	1	answerValueSet could not be resolved
+11-hidden-required-bad-regex.json	1	invalid regex syntax
+22-regex-invalid-syntax.json	1	invalid regex syntax
+30-answerValueSet-unresolved.json	1	answerValueSet could not be resolved
+37-answerValueSet-fragment-missing-contained.json	1	answerValueSet could not be resolved
+12-rr-max-over-bounds.json	1	declared value range is outside typical physiological bounds
+13-glucose-mgdl-sane-ok.json	0	unit dimension does not match concept
+13-glucose-mgdl-sane-ok.json	0	declared value range is outside typical physiological bounds
+14-glucose-mass-code-with-molar-unit.json	1	unit dimension does not match concept
