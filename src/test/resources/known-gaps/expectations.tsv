@@ -1,0 +1,43 @@
+# known-gaps expectations
+# filename<TAB>max_error_fatal<TAB>gapKey
+# Fixture intentionally looks wrong for gapKey, but validator must not emit error/fatal.
+# Warnings/information are allowed. See README.md for gapKey definitions.
+
+09-enableWhenExpression-cql-not-evaluated.json	0	expression-not-compiled
+23-regex-never-matches.json	0	extension-semantics-unchecked
+24-mimeType-and-maxSize-on-string.json	0	extension-semantics-unchecked
+25-entryFormat-on-boolean.json	0	extension-semantics-unchecked
+26-itemControl-textbox-on-choice.json	0	extension-semantics-unchecked
+28-supportLink-relative-uri.json	0	extension-semantics-unchecked
+29-maxLength-zero.json	0	extension-semantics-unchecked
+31-definition-unresolved.json	0	unresolved-reference
+32-cqf-library-unresolved.json	0	unresolved-reference
+33-derivedFrom-unresolved-warning-only.json	0	unresolved-reference
+35-preferredTerminologyServer-unreachable.json	0	unresolved-reference
+36-referenceFilter-uncompiled.json	0	unresolved-reference
+40-sdc-rend-1-nested-page-not-enforced.json	0	authoring-soft-rule
+41-prefix-duplicates-allowed.json	0	authoring-soft-rule
+45-enableWhen-forward-reference-warning-only.json	0	authoring-soft-rule
+46-usageMode-capture-on-display.json	0	authoring-soft-rule
+47-optionExclusive-on-open-choice-alone.json	0	authoring-soft-rule
+48-designNote-unrelated-markdown.json	0	authoring-soft-rule
+50-observationExtract-true-no-mapping.json	0	sdc-runtime-not-executed
+51-launchContext-unused.json	0	sdc-runtime-not-executed
+54-assembleContext-unused.json	0	sdc-runtime-not-executed
+55-targetStructureMap-unresolved-no-extract-profile.json	0	unresolved-reference
+60-name-missing-machine-id-ok.json	0	authoring-soft-rule
+61-linkId-guid-opaque.json	0	authoring-soft-rule
+62-deeply-nested-groups.json	0	authoring-soft-rule
+63-enableWhen-answerString-nbsp.json	0	authoring-soft-rule
+64-choice-answerOption-display-whitespace.json	0	authoring-soft-rule
+66-required-group-with-optional-children-only.json	0	authoring-soft-rule
+67-subjectType-empty-array.json	0	authoring-soft-rule
+68-jurisdiction-example-coding-unchecked.json	0	authoring-soft-rule
+72-initialExpression-fhir-query-not-executed.json	0	expression-or-sdc-gap
+73-answerExpression-fhir-query-not-executed.json	0	expression-or-sdc-gap
+83-combo-circular-ew-and-prefix-dup.json	0	authoring-soft-rule
+84-combo-mime-on-string-and-definition-missing.json	0	combo-gap
+87-constraint-key-duplicate.json	0	combo-gap
+88-signatureRequired-no-guidance.json	0	combo-gap
+92-entryFormat-nonsense-pattern.json	0	extension-semantics-unchecked
+93-usageMode-display-on-question.json	0	extension-semantics-unchecked

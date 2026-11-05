@@ -1,0 +1,32 @@
+{
+  "resourceType": "Questionnaire",
+  "status": "draft",
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">x</div>"
+  },
+  "item": [
+    {
+      "linkId": "q1",
+      "type": "open-choice",
+      "text": "Q",
+      "answerOption": [
+        {
+          "valueString": "only",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-optionExclusive",
+              "valueBoolean": true
+            }
+          ]
+        }
+      ],
+      "code": [
+        {
+          "system": "https://csiro.au/CodeSystem/rpms-fixtures",
+          "code": "47-optionExclusive-on-open-choice-alone--q1"
+        }
+      ]
+    }
+  ]
+}
