@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>R4 Questionnaire live validation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>R4 Questionnaire — live validation</h1>
+      <label>
+        Terminology
+        <select id="terminologyServer" title="Remote terminology server"></select>
+      </label>
+      <input
+        type="url"
+        id="terminologyUrl"
+        class="hidden"
+        placeholder="https://tx.fhir.org/r4"
+        title="Custom remote terminology base URL"
+      />
+      <label><input type="checkbox" id="optBlur" /> Validate on blur only</label>
+      <button type="button" id="btnValidate">Validate now</button>
+    </header>
+    <div id="editor"></div>
+    <div id="bottom-panel">
+      <div id="panel-resize-handle" title="Drag to resize issues panel"></div>
+      <div id="status">Ready.</div>
+      <div id="issues"></div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.45.0/min/vs/loader.min.js"></script>
+    <script src="issue-locator.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
